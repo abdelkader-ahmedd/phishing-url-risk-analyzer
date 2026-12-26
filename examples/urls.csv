@@ -1,0 +1,7 @@
+url,note
+https://www.paypal.com/account,official domain (low)
+https://example.com/,plain example domain (low)
+https://paypa1-secure-login.xyz/verify?redirect=https://evil.example/,leetspeak brand + lure + redirect
+https://paypal.com@185.220.1.9/login,at-sign confusion + IP host
+https://login.microsoft.com.evil.example/verify,brand in subdomain of unrelated domain
+https://xn--pypal-4ve.com/login,punycode homograph-style host

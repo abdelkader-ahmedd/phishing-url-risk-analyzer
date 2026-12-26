@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-url-risk-analyzer"
+version = "1.0.0"
+description = "Offline, explainable phishing-URL risk heuristics (stdlib only, never fetches URLs)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abdelkader Ahmed" }]
+keywords = ["phishing", "url-analysis", "security", "heuristics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+phishing-url-risk-analyzer = "phishing_url_risk_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
